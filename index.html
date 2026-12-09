@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sahil &amp; Rohit — Full-Stack Web Developers &amp; UI Designers</title>
+  <meta
+    name="description"
+    content="Portfolio of Sahil & Rohit — crafting fast, accessible, and fully responsive web applications, modern interfaces, and scalable digital products."
+  />
+  <meta name="theme-color" content="#0b1120" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Header & Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Sahil and Rohit Home">
+        <span class="brand-mark" aria-hidden="true">SR</span>
+        <span class="brand-name">Sahil<span>&amp;</span>Rohit</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#skills" class="nav-link">Tech Stack</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="icon-btn"
+          id="themeToggle"
+          aria-label="Toggle color theme"
+          title="Switch light/dark theme"
+        >
+          <span class="theme-icon" aria-hidden="true">☀️</span>
+        </button>
+
+        <a href="#contact" class="btn btn-primary btn-sm header-cta">Let's Talk</a>
+
+        <button
+          type="button"
+          class="icon-btn mobile-menu-btn"
+          id="menuToggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+        >
+          <span class="hamburger" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Overlay & Menu -->
+  <div class="drawer-overlay" id="drawerOverlay" hidden></div>
+  <aside class="mobile-drawer" id="mobileDrawer" aria-label="Mobile Navigation" aria-hidden="true">
+    <div class="drawer-header">
+      <a href="#top" class="brand">
+        <span class="brand-mark" aria-hidden="true">SR</span>
+        <span class="brand-name">Sahil<span>&amp;</span>Rohit</span>
+      </a>
+      <button type="button" class="icon-btn" id="drawerClose" aria-label="Close navigation menu">
+        ✕
+      </button>
+    </div>
+
+    <nav class="drawer-nav">
+      <a href="#about" class="drawer-link">About Us</a>
+      <a href="#services" class="drawer-link">Services</a>
+      <a href="#projects" class="drawer-link">Featured Projects</a>
+      <a href="#skills" class="drawer-link">Tech Stack</a>
+      <a href="#contact" class="drawer-link">Contact</a>
+    </nav>
+
+    <div class="drawer-footer">
+      <a href="#contact" class="btn btn-primary btn-full drawer-link">Start a Project →</a>
+      <a
+        href="https://github.com/Rohixtx2504"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn btn-outline btn-full"
+      >
+        GitHub Profile ↗
+      </a>
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-glow hero-glow-1" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-2" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            Available for freelance &amp; full-time collaborations
+          </div>
+
+          <h1>
+            We build <span class="gradient-text">responsive, high-speed</span> web experiences.
+          </h1>
+
+          <p class="hero-subtitle">
+            Hi, we're <strong>Sahil &amp; Rohit</strong> — developers focused on clean interfaces,
+            scalable full-stack engineering, and mobile-first products that look crisp on every screen.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary btn-lg">Explore Projects →</a>
+            <a href="#contact" class="btn btn-outline btn-lg">Get in Touch</a>
+          </div>
+
+          <div class="hero-stats" aria-label="Key achievements">
+            <div class="stat-item">
+              <strong>15+</strong>
+              <span>Projects Shipped</span>
+            </div>
+            <div class="stat-item">
+              <strong>100%</strong>
+              <span>Mobile Responsive</span>
+            </div>
+            <div class="stat-item">
+              <strong>98+</strong>
+              <span>Lighthouse Score</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="code-card" role="region" aria-label="Developer profile summary">
+            <div class="code-card-header">
+              <div class="window-dots" aria-hidden="true">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+              </div>
+              <span class="code-filename">portfolio.config.js</span>
+            </div>
+
+            <pre class="code-block"><code><span class="tok-kw">const</span> <span class="tok-var">studio</span> = {
+  <span class="tok-prop">name</span>: <span class="tok-str">"Sahil &amp; Rohit"</span>,
+  <span class="tok-prop">focus</span>: [<span class="tok-str">"Full-Stack Web"</span>, <span class="tok-str">"Responsive UI"</span>],
+  <span class="tok-prop">stack</span>: [<span class="tok-str">"HTML5"</span>, <span class="tok-str">"CSS3"</span>, <span class="tok-str">"JavaScript"</span>, <span class="tok-str">"Node.js"</span>],
+  <span class="tok-prop">devices</span>: <span class="tok-str">"320px → 4K"</span>,
+  <span class="tok-prop">readyToBuild</span>: <span class="tok-bool">true</span>
+};</code></pre>
+
+            <div class="device-badges">
+              <span class="device-badge">📱 320px Mobile</span>
+              <span class="device-badge">📟 768px Tablet</span>
+              <span class="device-badge">💻 1440px Desktop</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About / Team Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Who We Are</span>
+          <h2>Two builders, one shared obsession with quality.</h2>
+          <p>
+            We combine thoughtful interface design with reliable backend architecture so your
+            website feels effortless for every visitor.
+          </p>
+        </div>
+
+        <div class="team-grid">
+          <article class="card team-card reveal">
+            <div class="team-top">
+              <div class="avatar avatar-indigo" aria-hidden="true">S</div>
+              <div>
+                <h3>Sahil</h3>
+                <p class="role-label">Frontend &amp; UI/UX Engineer</p>
+              </div>
+            </div>
+            <p class="card-desc">
+              Specializes in responsive design systems, accessible HTML/CSS architectures, fluid
+              layouts, and smooth micro-interactions across mobile and desktop.
+            </p>
+            <div class="tag-list">
+              <span>Responsive CSS</span>
+              <span>UI Design</span>
+              <span>JavaScript</span>
+              <span>Accessibility</span>
+            </div>
+          </article>
+
+          <article class="card team-card reveal">
+            <div class="team-top">
+              <div class="avatar avatar-emerald" aria-hidden="true">R</div>
+              <div>
+                <h3>Rohit</h3>
+                <p class="role-label">Full-Stack Developer</p>
+              </div>
+            </div>
+            <p class="card-desc">
+              Focuses on Node.js APIs, MongoDB data modeling, authentication flows, and connecting
+              modern frontends to fast, secure backend services.
+            </p>
+            <div class="tag-list">
+              <span>Node.js</span>
+              <span>Express</span>
+              <span>MongoDB</span>
+              <span>REST APIs</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section section-alt" id="services">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">What We Do</span>
+          <h2>End-to-end web development tailored to your goals.</h2>
+          <p>
+            From concept wireframes to production deployment, every pixel and endpoint is crafted
+            with care.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="card service-card reveal">
+            <div class="service-icon" aria-hidden="true">🎨</div>
+            <h3>Responsive UI Design</h3>
+            <p>
+              Mobile-first layouts using modern CSS Grid, Flexbox, and fluid typography so sites
+              adapt cleanly from 320px phones to ultrawide monitors.
+            </p>
+          </article>
+
+          <article class="card service-card reveal">
+            <div class="service-icon" aria-hidden="true">⚡</div>
+            <h3>Frontend Engineering</h3>
+            <p>
+              Fast, semantic HTML5 and modular JavaScript with zero layout shift, crisp animations,
+              and touch-friendly controls.
+            </p>
+          </article>
+
+          <article class="card service-card reveal">
+            <div class="service-icon" aria-hidden="true">🛠️</div>
+            <h3>Backend &amp; APIs</h3>
+            <p>
+              Secure RESTful APIs with Node.js, Express, JWT authentication, and clean MongoDB
+              schemas built for real-world scale.
+            </p>
+          </article>
+
+          <article class="card service-card reveal">
+            <div class="service-icon" aria-hidden="true">🚀</div>
+            <h3>Performance &amp; Deployment</h3>
+            <p>
+              SEO-ready markup, optimized assets, accessibility checks, and seamless hosting on
+              GitHub Pages, Vercel, or cloud servers.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head section-head-row reveal">
+          <div>
+            <span class="eyebrow">Selected Work</span>
+            <h2>Featured Projects</h2>
+            <p>Filter by discipline and inspect any project for architecture details.</p>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">
+              All
+            </button>
+            <button type="button" class="filter-btn" data-filter="fullstack" role="tab" aria-selected="false">
+              Full-Stack
+            </button>
+            <button type="button" class="filter-btn" data-filter="frontend" role="tab" aria-selected="false">
+              Frontend
+            </button>
+            <button type="button" class="filter-btn" data-filter="uiux" role="tab" aria-selected="false">
+              UI / UX
+            </button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <article class="card project-card reveal" data-category="fullstack">
+            <div class="project-banner banner-indigo">
+              <span class="project-badge">Full-Stack</span>
+              <span class="project-emoji" aria-hidden="true">💼</span>
+            </div>
+            <div class="project-body">
+              <h3>FindNaukri Job Portal</h3>
+              <p>
+                Complete job search and recruitment platform featuring candidate dashboards, live
+                application tracking, recruiter shortlisting, and duplicate prevention.
+              </p>
+              <div class="tag-list">
+                <span>HTML/CSS/JS</span>
+                <span>Node.js</span>
+                <span>Express</span>
+                <span>MongoDB</span>
+              </div>
+              <div class="project-actions">
+                <button
+                  type="button"
+                  class="btn btn-outline btn-sm project-detail-btn"
+                  data-title="FindNaukri Job Portal"
+                  data-category="Full-Stack Web Application"
+                  data-summary="End-to-end recruitment platform with separate student and recruiter portals, job filtering, resume uploads, status tracking, application withdrawal, and company verification."
+                  data-highlights="Responsive across 320px–4K viewports|JWT authentication & role-based dashboards|MongoDB unique indexing to block duplicate applications|Live shortlist, select/hire, and reject workflows"
+                  data-stack="HTML5, CSS3, Vanilla JS, Node.js, Express, MongoDB"
+                >
+                  View Details →
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card project-card reveal" data-category="frontend">
+            <div class="project-banner banner-emerald">
+              <span class="project-badge">Frontend</span>
+              <span class="project-emoji" aria-hidden="true">📊</span>
+            </div>
+            <div class="project-body">
+              <h3>Pulse Analytics Dashboard</h3>
+              <p>
+                Interactive SaaS metrics interface with collapsible navigation, KPI cards, live
+                filtering, and dark/light theme support.
+              </p>
+              <div class="tag-list">
+                <span>CSS Grid</span>
+                <span>Flexbox</span>
+                <span>Vanilla JS</span>
+                <span>Charts</span>
+              </div>
+              <div class="project-actions">
+                <button
+                  type="button"
+                  class="btn btn-outline btn-sm project-detail-btn"
+                  data-title="Pulse Analytics Dashboard"
+                  data-category="Frontend SaaS Interface"
+                  data-summary="A high-contrast responsive analytics dashboard built without heavy frameworks, featuring fluid card grids, instant table search, and persistent dark/light theming."
+                  data-highlights="Zero horizontal scroll on all mobile viewports|44px+ accessible touch targets|CSS custom properties for instant theme switching|Smooth drawer navigation on tablet & mobile"
+                  data-stack="HTML5, Modern CSS, Vanilla JavaScript"
+                >
+                  View Details →
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card project-card reveal" data-category="uiux">
+            <div class="project-banner banner-amber">
+              <span class="project-badge">UI / UX</span>
+              <span class="project-emoji" aria-hidden="true">🛍️</span>
+            </div>
+            <div class="project-body">
+              <h3>Nova Storefront Experience</h3>
+              <p>
+                Conversion-focused e-commerce landing page and product gallery with fluid cards,
+                category filters, and frictionless mobile checkout flow.
+              </p>
+              <div class="tag-list">
+                <span>Design System</span>
+                <span>Fluid Typography</span>
+                <span>Mobile-First</span>
+              </div>
+              <div class="project-actions">
+                <button
+                  type="button"
+                  class="btn btn-outline btn-sm project-detail-btn"
+                  data-title="Nova Storefront Experience"
+                  data-category="UI/UX & Responsive Storefront"
+                  data-summary="Designed and built a modern retail storefront emphasizing visual hierarchy, fast load times, and effortless one-handed mobile browsing."
+                  data-highlights="Clamp-based fluid typography scale|Responsive bento product grids|High-contrast WCAG AA palette|Touch-optimized carousel & filters"
+                  data-stack="Figma, HTML5, CSS3, JavaScript"
+                >
+                  View Details →
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tech Stack Section -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Toolbox</span>
+          <h2>Technologies We Work With</h2>
+          <p>Battle-tested web standards and modern tooling for dependable performance.</p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card reveal">
+            <div class="skill-head">
+              <strong>HTML5 &amp; Semantic Markup</strong>
+              <span>98%</span>
+            </div>
+            <div class="skill-bar" aria-hidden="true"><span style="width: 98%"></span></div>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-head">
+              <strong>CSS3, Grid, Flexbox &amp; Responsive Design</strong>
+              <span>96%</span>
+            </div>
+            <div class="skill-bar" aria-hidden="true"><span style="width: 96%"></span></div>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-head">
+              <strong>JavaScript (ES6+) &amp; DOM Architecture</strong>
+              <span>92%</span>
+            </div>
+            <div class="skill-bar" aria-hidden="true"><span style="width: 92%"></span></div>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-head">
+              <strong>Node.js &amp; Express REST APIs</strong>
+              <span>90%</span>
+            </div>
+            <div class="skill-bar" aria-hidden="true"><span style="width: 90%"></span></div>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-head">
+              <strong>MongoDB &amp; Mongoose Modeling</strong>
+              <span>88%</span>
+            </div>
+            <div class="skill-bar" aria-hidden="true"><span style="width: 88%"></span></div>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-head">
+              <strong>Git, GitHub &amp; Deployment Workflows</strong>
+              <span>94%</span>
+            </div>
+            <div class="skill-bar" aria-hidden="true"><span style="width: 94%"></span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-layout">
+          <div class="contact-info reveal">
+            <span class="eyebrow">Get In Touch</span>
+            <h2>Have an idea? Let's build something remarkable.</h2>
+            <p>
+              Whether you need a responsive website, a full-stack web app, or a UI refresh, send
+              us a message and we'll get back to you promptly.
+            </p>
+
+            <div class="contact-links">
+              <a
+                href="https://github.com/Rohixtx2504/sahilrohit04"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-card"
+              >
+                <span class="contact-icon" aria-hidden="true">🐙</span>
+                <div>
+                  <strong>GitHub Repository</strong>
+                  <span>github.com/Rohixtx2504/sahilrohit04</span>
+                </div>
+              </a>
+
+              <div class="contact-card">
+                <span class="contact-icon" aria-hidden="true">📍</span>
+                <div>
+                  <strong>Location</strong>
+                  <span>India · Available Worldwide (Remote)</span>
+                </div>
+              </div>
+
+              <div class="contact-card">
+                <span class="contact-icon" aria-hidden="true">⏱️</span>
+                <div>
+                  <strong>Response Time</strong>
+                  <span>Usually within 24 hours</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <form class="card contact-form reveal" id="contactForm" novalidate>
+            <h3>Send a Message</h3>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="senderName">Your Name</label>
+                <input
+                  type="text"
+                  id="senderName"
+                  name="name"
+                  placeholder="Enter your name"
+                  required
+                  autocomplete="name"
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="senderEmail">Email Address</label>
+                <input
+                  type="email"
+                  id="senderEmail"
+                  name="email"
+                  placeholder="you@example.com"
+                  required
+                  autocomplete="email"
+                />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="projectType">Project Type</label>
+              <select id="projectType" name="projectType">
+                <option value="Responsive Website">Responsive Website</option>
+                <option value="Full-Stack Web App">Full-Stack Web App</option>
+                <option value="UI/UX Redesign">UI / UX Redesign</option>
+                <option value="Other Collaboration">Other Collaboration</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="senderMessage">Project Details</label>
+              <textarea
+                id="senderMessage"
+                name="message"
+                rows="4"
+                placeholder="Tell us about your project, timeline, and goals..."
+                required
+              ></textarea>
+            </div>
+
+            <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+
+            <button type="submit" class="btn btn-primary btn-full btn-lg">
+              Send Message →
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#top" class="brand">
+            <span class="brand-mark" aria-hidden="true">SR</span>
+            <span class="brand-name">Sahil<span>&amp;</span>Rohit</span>
+          </a>
+          <p>
+            Crafting responsive, accessible, and fast web products with modern web standards.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Tech Stack</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Connect</h4>
+          <ul>
+            <li>
+              <a href="https://github.com/Rohixtx2504" target="_blank" rel="noopener noreferrer">
+                GitHub Profile ↗
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://github.com/Rohixtx2504/sahilrohit04"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Source Repository ↗
+              </a>
+            </li>
+            <li><a href="#contact">Contact Form</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="currentYear">2026</span> Sahil &amp; Rohit. All rights reserved.</p>
+        <a href="#top" class="back-to-top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="eyebrow" id="modalCategory">Project</span>
+          <h3 id="modalTitle">Project Title</h3>
+        </div>
+        <button type="button" class="icon-btn" id="modalClose" aria-label="Close project details">
+          ✕
+        </button>
+      </div>
+      <div class="modal-body">
+        <p id="modalSummary"></p>
+        <h4>Key Highlights</h4>
+        <ul class="modal-list" id="modalHighlights"></ul>
+        <h4>Technologies Used</h4>
+        <div class="tag-list" id="modalStack"></div>
+      </div>
+      <div class="modal-footer">
+        <a href="#contact" class="btn btn-primary" id="modalContactBtn">Build Something Similar →</a>
+        <button type="button" class="btn btn-outline" id="modalDismissBtn">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
